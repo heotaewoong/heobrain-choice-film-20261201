@@ -1,0 +1,21 @@
+{
+  "Babylon.js": {
+    "version": "9.38.0",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/BabylonJS/Babylon.js",
+    "distribution": "https://registry.npmjs.org/babylonjs/-/babylonjs-9.38.0.tgz",
+    "runtime_file": "vendor/babylon.js",
+    "sha256": "891cd2d2591bfc0234a119f40ef326eaae1a525cce023cc9619a45484181486e",
+    "modified": false,
+    "license_file": "licenses/BabylonJS-LICENSE",
+    "notice": "licenses/BabylonJS-NOTICE.md"
+  },
+  "Puppeteer Core": {
+    "version": "25.19.0",
+    "license": "Apache-2.0",
+    "use": "render-only dependency",
+    "license_source": "https://raw.githubusercontent.com/puppeteer/puppeteer/puppeteer-core-v25.19.0/LICENSE",
+    "license_file": "licenses/Puppeteer-LICENSE",
+    "bundled_in_runtime": false
+  }
+}
